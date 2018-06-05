@@ -1,0 +1,3 @@
+Welcome to the JKsock wiki!
+it is a simple version for kiritow's gsock that is a cpp socket wrapper.
+!! but it looks be made too simple that 就像没封装一样
